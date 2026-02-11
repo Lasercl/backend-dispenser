@@ -1,0 +1,19 @@
+# File konfigurasi rahasia
+.env
+
+# Folder library (berat-beratin repo dan bisa di-install ulang)
+node_modules/
+
+# File log error
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Folder build/dist (hasil compile)
+dist/
+build/
+
+# File sistem (khusus Mac/Windows)
+.DS_Store
+Thumbs.db
+serviceAccountKey.json
